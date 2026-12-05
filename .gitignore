@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets/
+
+# VS Code and local Docker configuration
+.vscode/
+.docker/
+docker-data/
+
+# Logs
+*.log
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database files
+*.mdf
+*.ldf
+*.ndf
+*.bak
+backup/
+backups/
+
+# Operating system
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary files
+tmp/
+temp/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Pytest
+.pytest_cache/
