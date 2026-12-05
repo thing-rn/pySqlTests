@@ -1,4 +1,6 @@
-# Python and SQL Server development environment
+# SqlPyTests
+
+## Python and SQL Server development environment
 
 This project runs Python 3.12 and SQL Server 2022 with Docker Compose. The
 application container includes Microsoft ODBC Driver 18, SQLAlchemy, and
